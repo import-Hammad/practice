@@ -1,0 +1,10 @@
+git fetch origin
+git merge origin/main
+
+git merge integrates changes by creating a new merge commit, preserving the history of both branches.
+git rebase moves your branch on top of another, rewriting commit history to create a linear sequence.
+
+main – the default and stable development branch
+feature/* – for all new features and enhancements
+release/* – for preparing and testing production releases
+hotfix/* – for urgent bug fixes or patches to production
