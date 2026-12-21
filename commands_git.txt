@@ -8,3 +8,17 @@ main – the default and stable development branch
 feature/* – for all new features and enhancements
 release/* – for preparing and testing production releases
 hotfix/* – for urgent bug fixes or patches to production
+
+git merge -s ours feature-branch
+
+git checkout --theirs conflicted_file.txt
+git add conflicted_file.txt
+
+git tag -a v1.0.3 -m "Release version 1.0.3 with critical bug fixes"
+git push origin v1.0.3
+
+git rebase -i HEAD~4
+
+git update-index --assume-unchanged file.txt
+
+git update-index --no-assume-unchanged file.txt
